@@ -22,9 +22,9 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     env:
-      RELEASE_TAG: web-2026-12-01-697
-      ZIP_NAME: LoneStarAshes-Web-2026-12-01-697.zip
-      ZIP_SHA256: "723861135c25ea6fd44164922c4c125f9985bbcd7d53b270b726517ee7f1e7a8"
+      RELEASE_TAG: web-2026-12-08-730
+      ZIP_NAME: LoneStarAshes-Web-2026-12-08-730.zip
+      ZIP_SHA256: "beebb37b85fb8711cc31d537535e117823a2891b8ecf666ff5a827f2d2d2258a"
     steps:
       - name: Configure Pages
         uses: actions/configure-pages@v5
